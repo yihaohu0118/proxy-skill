@@ -1,0 +1,8 @@
+/target
+# Local secrets: never commit these.
+config.json
+session.json
+captcha.img
+*.pem
+*.key
+.env

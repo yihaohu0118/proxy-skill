@@ -6,3 +6,8 @@ captcha.img
 *.pem
 *.key
 .env
+# network skill: real proxy addresses / ports live only in ~/.config/proxy-skill/config.env
+config.env
+*.token
+.DS_Store
+__pycache__/

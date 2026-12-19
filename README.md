@@ -1,5 +1,7 @@
 # westlake-connect
 
+> 本仓库同时是一份**网络连接 skill**：各台机器（笔记本、LinsLab、DILab、外部 GPU 机器）怎么访问 Hugging Face / GitHub / PyPI、怎么跨集群传大文件，见 [`SKILL.md`](SKILL.md) 和 `scripts/`（真实地址只放本地 `~/.config/proxy-skill/config.env`，模板 `config.example.env`）。
+
 无界面的 EasyConnect（深信服 SSL VPN）客户端，用 Rust 编写，面向西湖大学 VPN（`vpn.westlake.edu.cn`），也适用于其他 EasyConnect 服务器。
 
 它登录 VPN 后建立 L3 隧道，在本机提供 **SOCKS5** 和 **HTTP** 代理。TCP/IP 协议栈跑在用户态（smoltcp），所以：
